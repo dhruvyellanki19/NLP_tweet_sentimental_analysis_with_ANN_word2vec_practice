@@ -1,0 +1,17 @@
+# Python cache & venv
+__pycache__/
+*.pyc
+tweet_sentiment_venv
+.env
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
+

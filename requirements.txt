@@ -1,0 +1,24 @@
+# Core
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+wordcloud
+
+# NLP
+nltk
+spacy
+gensim
+
+# Machine Learning
+scikit-learn
+
+# Deep Learning
+tensorflow
+
+# Optional / Utilities
+jupyterlab
+scipy
+scikit-plot
