@@ -15,3 +15,5 @@ tweet_sentiment_venv
 .vscode/
 .idea/
 
+# Large dataset files
+twitter_sentimental analysis.csv
