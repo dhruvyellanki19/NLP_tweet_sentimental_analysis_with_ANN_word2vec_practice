@@ -20,7 +20,13 @@ The project uses a Twitter sentiment analysis dataset containing:
 - **Encoding**: Latin-1
 - **Columns**: target, id, date, flag, user, text
 - **Target Values**: 0 (negative sentiment), 4 (positive sentiment, converted to 1)
-- **Size**: Contains duplicate removal and data cleaning
+- **Size**: ~227MB (contains 1.6M tweets after duplicate removal and data cleaning)
+
+**📥 Dataset Download:**
+Due to GitHub's file size limitations, the dataset is not included in this repository. You can:
+1. Download the Sentiment140 dataset from [Stanford's official source](http://help.sentiment140.com/for-students)
+2. Or use any Twitter sentiment dataset with similar format
+3. Place the CSV file in the project root as `twitter_sentimental analysis.csv`
 
 ## 🛠️ Technology Stack
 
